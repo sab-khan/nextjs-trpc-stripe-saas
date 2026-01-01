@@ -22,3 +22,8 @@ export * from "./projects.queries";
 // Subscription queries
 export * from "./subscriptions.queries";
 
+// API Key queries
+export * from "./api-keys.queries";
+
+// Audit Log queries
+export * from "./audit-logs.queries";
